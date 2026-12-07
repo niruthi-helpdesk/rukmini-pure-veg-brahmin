@@ -1,0 +1,61 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#31563b">
+  <title>Pure Brahmin Veg Meals | Homemade Lunch</title>
+  <link rel="stylesheet" href="styles.css">
+  <script src="config.js"></script>
+  <script defer src="app.js"></script>
+</head>
+<body>
+<header class="hero">
+  <div class="devotion">ఓం శ్రీ మాత్రే నమః</div>
+  <div class="slokam">చింతామణి గృహాంతస్థా పంచబ్రహ్మాసన స్థితా</div>
+  <p class="eyebrow">HOMEMADE • FRESHLY PREPARED • VEGETARIAN</p>
+  <h1>Pure Brahmin Veg Meals</h1>
+  <p class="lead">A comforting, traditional home-style lunch, prepared fresh with care.</p>
+  <a class="button light" href="#order">Order today's meal</a>
+</header>
+<main>
+  <section class="intro">
+    <div><p class="eyebrow">TODAY'S LUNCH</p><h2>A complete, satisfying meal</h2>
+      <p>Good-quality rice with ghee, two seasonal vegetable curries, dal (pappu), pickle and curd.</p>
+      <p class="muted">Freshly prepared in small batches. Delivery area and availability are confirmed by us before an order is accepted.</p>
+    </div>
+    <div class="price-card"><span>Per meal</span><strong>₹180</strong><small>Delivery, if applicable, is confirmed separately.</small></div>
+  </section>
+  <section class="meal-grid">
+    <div class="meal-item"><span class="food-icon">🍚</span><b>Rice with ghee</b><small>One generous bowl</small></div>
+    <div class="meal-item"><span class="food-icon">🥬</span><b>Two vegetable curries</b><small>Seasonal vegetables</small></div>
+    <div class="meal-item"><span class="food-icon">🥣</span><b>Dal / Pappu</b><small>Home-style preparation</small></div>
+    <div class="meal-item"><span class="food-icon">🥭</span><b>Pickle & curd</b><small>A traditional finish</small></div>
+  </section>
+  <section class="order-section" id="order">
+    <div class="section-heading"><p class="eyebrow">PLACE AN ORDER</p><h2>Order today's lunch</h2><p>Orders close at 11:00 AM. Target delivery is by 1:30 PM, subject to address confirmation.</p></div>
+    <div class="order-layout">
+      <form id="orderForm" class="panel">
+        <label>Your name<input name="name" required maxlength="80" autocomplete="name"></label>
+        <label>Mobile number<input name="phone" required inputmode="tel" pattern="[0-9 +()-]{10,18}" autocomplete="tel"></label>
+        <label>Delivery address<textarea name="address" required rows="3" maxlength="500" autocomplete="street-address"></textarea></label>
+        <label>Area / landmark<input name="area" required maxlength="120" placeholder="Ameenpur, Chandanagar or nearby"></label>
+        <label>Number of meals<select name="quantity" id="quantity"><option value="1">1 meal</option><option value="2">2 meals</option><option value="3">3 meals</option><option value="4">4 meals</option><option value="5">5 meals</option><option value="6">6 meals</option><option value="7">7 meals</option><option value="8">8 meals</option><option value="9">9 meals</option><option value="10">10 meals</option></select></label>
+        <label>Notes (optional)<textarea name="notes" rows="2" maxlength="300" placeholder="Any delivery instructions"></textarea></label>
+        <div class="total-line"><span>Meal total</span><strong id="total">₹180</strong></div>
+        <p class="tiny muted">Delivery charges, if any, will be confirmed before acceptance.</p>
+        <button class="button" type="submit">Submit order request</button>
+        <p id="formMessage" class="message" role="status"></p>
+      </form>
+      <aside class="panel payment">
+        <h3>UPI payment</h3>
+        <p>After we confirm your order, pay using the QR below. We will manually verify the payment before marking it paid.</p>
+        <img id="qrImage" src="upi-qr.webp" alt="UPI payment QR code" onerror="this.style.display='none'">
+        <p class="tiny muted">Please do not pay until we confirm your order and amount. Keep your UPI transaction reference.</p>
+        <div class="hours"><b>Order cutoff</b><span>11:00 AM</span><b>Target delivery</b><span>By 1:30 PM</span><b>Daily capacity</b><span>10 meals</span></div>
+      </aside>
+    </div>
+  </section>
+  <section class="contact-note"><h2>Questions?</h2><p>Submit an order request. We will contact you to confirm delivery availability and payment details.</p></section>
+</main>
+<footer>Pure Brahmin Veg Meals · Homemade with care</footer>
+</body></html>
